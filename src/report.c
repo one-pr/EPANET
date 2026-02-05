@@ -205,6 +205,12 @@ void writelogo(Project *pr)
     rpt->LineNum = 2;
     fprintf(rpt->RptFile, FMT18);
     fprintf(rpt->RptFile, "%s", rpt->DateStamp);
+    /* XXX: 开发调试输出 */
+    {
+        writeline(pr, "[dev] repo:  one-pr/EPANET:v2.2-dev");
+        writeline(pr, "[dev] chinese output: 中文输出测试.");
+        writeline(pr, "[dev] END.");
+    }
     writeline(pr, LOGO1);
     writeline(pr, LOGO2);
     writeline(pr, LOGO3);
